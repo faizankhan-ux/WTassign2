@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f4f6;
+    color: #2f2a2e;
+}
+
+header {
+    background-color: #4a2545;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    background-color: #231924;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f4b942;
+}
+
+.container,
+.home {
+    width: 80%;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #d4cbd2;
+}
+
+.home {
+    text-align: center;
+}
+
+h2 {
+    color: #4a2545;
+    border-bottom: 2px solid #4a2545;
+    padding-bottom: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th,
+td {
+    border: 1px solid #b5a9b3;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #4a2545;
+    color: white;
+}
+
+.biodata th {
+    width: 30%;
+}
+
+li {
+    margin: 8px 0;
+}
+
+button {
+    background-color: #4a2545;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #33182f;
+}
+
+footer {
+    background-color: #231924;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
